@@ -1,0 +1,10 @@
+# 放密碼或鑰匙的檔案，永遠不要上傳
+.env
+.env.*
+secrets.json
+secrets.*
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
